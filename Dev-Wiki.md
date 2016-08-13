@@ -1,11 +1,11 @@
 ##SCREEN
 screen : creates a new screen  
 screen -ls : list of active screens  
-screen -r 31844[.pts-0.office] : reattach to the screen
-screen -S screen-name : create a screen with the name
-Inside the screen: 
-ctrl+a + k : kill the screen
-ctrl+a + d : detach from the screen 
+screen -r 31844[.pts-0.office] : reattach to the screen  
+screen -S screen-name : create a screen with the name  
+Inside the screen:  
+ctrl+a + k : kill the screen  
+ctrl+a + d : detach from the screen  
 ctrl+a + ? : list of commands 
 
 ##GIT
