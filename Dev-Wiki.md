@@ -9,17 +9,15 @@ ctrl+a + d : detach from the screen
 ctrl+a + ? : list of commands 
 
 ##GIT
-git init 
-git remote add origin git@github.com:wonder-web/start.git
-git pull origin master [sudo - if the first time after init]
-Public key
+git init  
+git remote add origin git@github.com:wonder-web/start.git  
+git pull origin master [sudo - if the first time after init - ??]
+Public key...
 
 ##NPM / NODE
 npm install --save-dev gulp-postcss
 npm install autoprefixer --save-dev
-npm install cssnext --save-dev
-npm install precss --save-dev
-FOR gulp to work : npm install -g gulp
+*FOR gulp to work:* npm install -g gulp
 
 npm list -g --depth=0 : list all the global npm modules
 sudo npm install npm -g : update npm
