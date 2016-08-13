@@ -23,7 +23,9 @@ npm list -g --depth=0 : list all the global npm modules
 sudo npm install npm -g : update npm
 sudo npm cache clean -f
 sudo npm install -g n
-sudo n stable / sudo n 0.8.21 : update node
+sudo n stable / sudo n 0.8.21 : update node  
+
+if (ERR cb() never called) try (sudo npm cache clean)
 
 ##CMD / BASH
 sudo rm -rf folderName : delete not empty folder
