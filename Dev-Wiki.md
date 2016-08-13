@@ -1,6 +1,6 @@
 ##SCREEN
-screen : creates a new screen
-screen -ls : list of active screens
+screen : creates a new screen  
+screen -ls : list of active screens  
 screen -r 31844[.pts-0.office] : reattach to the screen
 screen -S screen-name : create a screen with the name
 Inside the screen: 
