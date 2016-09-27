@@ -5,6 +5,14 @@
 
 ## Azure
 1. Sign in to the Azure Portal with the same account ([https://portal.azure.com/](https://portal.azure.com/))
-2. In the portal press "+ New -> Web + Mobile -> Web App":
+2. In the portal press + New -> Web + Mobile -> Web App:
 
-![](https://c2.staticflickr.com/6/5681/29972085385_6b16ce0005_h.jpg)
+![](https://c7.staticflickr.com/9/8558/29344727334_4b6ba68c8c_k.jpg)
+
+3. Then choose the web app you've just created -> Deployment Options -> Choose source - > Local git repository (if you want to deploy from the local repository, which makes sense for the prod) or GitHub, BitBucket etc.
+4. Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
+    $git init
+    $git add .
+    $git commit -m "1st commit to prod"
+    $git remote add prod https://... //<- see the pic below for the reference
+    $git push prod master
