@@ -23,4 +23,4 @@ $git push prod master
 
 ## Azure Domains
 * Go to your project -> Custom Domains -> + Add Hostname. Then type your domain address.
-* Domain Validation via A Record. In your DNS Settings add an A Record with the provided IP Address. Also add a TXT Record that points to your-project.azurewebsites.net
+* Domain Validation via A Record. In your DNS Settings add an A Record with the provided IP Address. Also add a TXT Record that points to [your-project.azurewebsites.net](your-project.azurewebsites.net)
