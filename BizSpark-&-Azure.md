@@ -10,11 +10,12 @@
 ![](https://c7.staticflickr.com/9/8558/29344727334_4b6ba68c8c_k.jpg)
 
 3. Then choose the web app you've just created -> Deployment Options -> Choose source - > Local git repository (if you want to deploy from the local repository, which makes sense for the prod) or GitHub, BitBucket etc.
-4. Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
+4. In the Portal go the the Overview of the app. Copy the "Git clone url"
+5. Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
 ``` 
 $git init
 $git add .
 $git commit -m "1st commit to prod"
-$git remote add prod https://... //<- see the pic below for the reference
+$git remote add prod https://... //<- Past the "Git clone url" from the previous step here
 $git push prod master
 ```
