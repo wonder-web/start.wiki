@@ -13,6 +13,7 @@
 4. Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
     
 `    $git init
+
     $git add .`
 
 `$git commit -m "1st commit to prod"`
