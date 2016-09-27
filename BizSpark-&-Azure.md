@@ -25,3 +25,7 @@ $git push prod master
 * Go to your project -> Custom Domains -> + Add Hostname. Then type your domain address.
 * Domain Validation via A Record. In your DNS Settings add an A Record with the provided IP Address. Also add a TXT Record that points to [your-project.azurewebsites.net](your-project.azurewebsites.net)
 * Check the your domain link to see if this works
+
+## Azure Dev Environment
+* Go to your project -> Deployment slots -> Add Slot -> (ex) Dev
+* Then choose this slot -> Deployment Options -> Choose Source -> ...
