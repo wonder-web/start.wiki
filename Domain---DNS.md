@@ -1,0 +1,15 @@
+## Domain 
+1. Buy a domain name or even several domains in different domain zones ([https://www.namecheap.com](https://www.namecheap.com))
+--- Now switch to the DNS parking --- 
+2. Change the default DNS nameservers to the ones provided by the DNS Parking
+
+
+## DNS Parking
+1. Go to the DNS parking website [https://www.cloudflare.com](https://www.cloudflare.com)
+2. Add all the new domains, your current settings will be exported, by the end of the process you will get the couple new nameservers
+--- Now switch back to Domain to finish it ---
+3. Set up the DNS Records
+
+
+## DNS Records
+1. 
