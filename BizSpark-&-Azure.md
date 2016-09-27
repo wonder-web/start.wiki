@@ -19,8 +19,9 @@ $git commit -m "1st commit to prod"
 $git remote add prod https://... # Past the "Git clone url" from the previous step here
 $git push prod master
 ```
-* Check the link http://your-project.azurewebsites.net to see if your set up works.
+* Check the link http://your-project.azurewebsites.net to see if your set up works
 
 ## Azure Domains
 * Go to your project -> Custom Domains -> + Add Hostname. Then type your domain address.
 * Domain Validation via A Record. In your DNS Settings add an A Record with the provided IP Address. Also add a TXT Record that points to [your-project.azurewebsites.net](your-project.azurewebsites.net)
+* Check the your domain link to see if this works
