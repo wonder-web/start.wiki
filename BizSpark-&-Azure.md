@@ -16,6 +16,6 @@
 $git init
 $git add .
 $git commit -m "1st commit to prod"
-$git remote add prod https://... //<- Past the "Git clone url" from the previous step here
+$git remote add prod https://... # Past the "Git clone url" from the previous step here
 $git push prod master
 ```
