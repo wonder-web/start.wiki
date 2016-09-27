@@ -29,3 +29,6 @@ $git push prod master
 ## Azure Dev Environment
 * Go to your project -> Deployment slots -> Add Slot -> (ex) Dev
 * Then choose this slot -> Deployment Options -> Choose Source -> ...
+* Go to the new slot overview and check [your-project-slot.azurewebsites.net](your-project-slot.azurewebsites.net) to see if it works
+* In the DNS settings add a CNAME where (ex) dev points to the [your-project-slot.azurewebsites.net](your-project-slot.azurewebsites.net). After several minutes slot.your-project.com should start working.
+* Swap...
