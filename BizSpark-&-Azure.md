@@ -11,7 +11,8 @@
 
 3. Then choose the web app you've just created -> Deployment Options -> Choose source - > Local git repository (if you want to deploy from the local repository, which makes sense for the prod) or GitHub, BitBucket etc.
 4. Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
-``` $git init
+``` 
+  $git init
     $git add .
 ```
 
