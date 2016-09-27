@@ -1,8 +1,7 @@
 ## Domain 
 1. Buy a domain name or even several domains in different domain zones ([https://www.namecheap.com](https://www.namecheap.com))
-
---- Now switch to the DNS parking --- 
-2. Change the default DNS nameservers to the ones provided by the DNS Parking
+2. --- Now switch to the DNS parking --- 
+3. Change the default DNS nameservers to the ones provided by the DNS Parking
 
 
 ## DNS Parking
