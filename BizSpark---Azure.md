@@ -4,3 +4,5 @@
 
 
 ## Azure
+1. Sign in to the Azure Portal with the same account ([https://portal.azure.com/](https://portal.azure.com/))
+2. 
