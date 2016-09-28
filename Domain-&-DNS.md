@@ -11,5 +11,6 @@
 4. Set up the DNS Records
 
 
-## DNS Records
-1. 
+## DNS Set Up
+The only record you should have from the start is CNAME where "www" points to "yourmaindomain.com"
+And also a forwarding rule where "www.yourdomain.com" forwards to "yourdomain.com"
