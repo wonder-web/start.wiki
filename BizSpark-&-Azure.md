@@ -29,6 +29,6 @@ $git push prod master
 ## Azure Dev Environment
 * Go to your project -> Deployment slots -> Add Slot -> (ex) Dev
 * Then choose this slot -> Deployment Options -> Choose Source -> ...
-* Go to the new slot overview and check [your-project-slot.azurewebsites.net](your-project-slot.azurewebsites.net) to see if it works
-* In the DNS settings add a CNAME where (ex) dev points to the [your-project-slot.azurewebsites.net](your-project-slot.azurewebsites.net). After several minutes slot.your-project.com should start working.
-* Swap...
+* Go to the new slot overview and check [your-project-dev.azurewebsites.net](your-project-dev.azurewebsites.net) to see if it works
+* In the DNS settings add a CNAME where (ex) dev points to the [your-project-slot.azurewebsites.net](your-project-dev.azurewebsites.net). Also go to the "Custom Domains" for this slot in the Azure portal, and add "dev.your-project.com" there. After several minutes dev.your-project.com should start working.
+* Repeat the first 3 steps (4th optional) for the new PreProd slot. (You can copy configuration from the Dev slot in the Portal).
