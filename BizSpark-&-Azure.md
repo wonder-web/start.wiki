@@ -10,8 +10,7 @@
 ![](https://c7.staticflickr.com/9/8558/29344727334_4b6ba68c8c_k.jpg)
 
 * Then choose the web app you've just created -> Deployment Options -> Choose source - > Local git repository (if you want to deploy from the local repository, which makes sense for the prod) or GitHub, BitBucket etc.
-* In the Portal go the the Overview of the app. Copy the "Git clone url"
-* For the Local git repository: Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
+* **_Only for the Local git repository_**: In the Portal go the the Overview of the app. Copy the "Git clone url". Create a folder for the project. In this folder clone the repo with the sources or create a test index.html, then do:
 ``` 
 $git init
 $git add .
